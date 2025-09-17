@@ -1,13 +1,13 @@
-package com.example;
+package com.example.api_produtos;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ApiProdutoAplication {
+public class ApiProdutosApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ApiProdutoAplication.class, args);
+		SpringApplication.run(ApiProdutosApplication.class, args);
 	}
 
 }
